@@ -1,0 +1,16 @@
+..\..\output\netbuf.o: ..\..\LWIP\src\api\netbuf.c
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/opt.h
+..\..\output\netbuf.o: ..\..\LWIP\lwipopts.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/debug.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/arch.h
+..\..\output\netbuf.o: ..\..\LWIP\arch/cc.h
+..\..\output\netbuf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/opt.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/netbuf.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/pbuf.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/err.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\ipv4\lwip/ip_addr.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/def.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/memp.h
+..\..\output\netbuf.o: ..\..\LWIP\src\include\lwip/memp_std.h
+..\..\output\netbuf.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

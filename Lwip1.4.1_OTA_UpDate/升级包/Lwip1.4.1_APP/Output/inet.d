@@ -1,0 +1,13 @@
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\core\ipv4\inet.c
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\lwip/opt.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\port\STM32F4x7\lwipopts.h
+..\..\output\inet.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\lwip/debug.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\lwip/arch.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\port\STM32F4x7\arch/cc.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\port\STM32F4x7\arch/cpu.h
+..\..\output\inet.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\lwip/opt.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\ipv4\lwip/inet.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\lwip/def.h
+..\..\output\inet.o: ..\..\lwip-1.4.1\src\include\ipv4\lwip/ip_addr.h

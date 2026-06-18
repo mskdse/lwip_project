@@ -1,0 +1,10 @@
+..\..\output\stats.o: ..\..\lwip-1.4.1\src\core\stats.c
+..\..\output\stats.o: ..\..\lwip-1.4.1\src\include\lwip/opt.h
+..\..\output\stats.o: ..\..\lwip-1.4.1\port\STM32F4x7\lwipopts.h
+..\..\output\stats.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\stats.o: ..\..\lwip-1.4.1\src\include\lwip/debug.h
+..\..\output\stats.o: ..\..\lwip-1.4.1\src\include\lwip/arch.h
+..\..\output\stats.o: ..\..\lwip-1.4.1\port\STM32F4x7\arch/cc.h
+..\..\output\stats.o: ..\..\lwip-1.4.1\port\STM32F4x7\arch/cpu.h
+..\..\output\stats.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\stats.o: ..\..\lwip-1.4.1\src\include\lwip/opt.h

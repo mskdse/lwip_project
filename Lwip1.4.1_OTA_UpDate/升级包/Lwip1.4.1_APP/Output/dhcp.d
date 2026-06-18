@@ -1,0 +1,10 @@
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\src\core\dhcp.c
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\src\include\lwip/opt.h
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\port\STM32F4x7\lwipopts.h
+..\..\output\dhcp.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\src\include\lwip/debug.h
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\src\include\lwip/arch.h
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\port\STM32F4x7\arch/cc.h
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\port\STM32F4x7\arch/cpu.h
+..\..\output\dhcp.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\dhcp.o: ..\..\lwip-1.4.1\src\include\lwip/opt.h

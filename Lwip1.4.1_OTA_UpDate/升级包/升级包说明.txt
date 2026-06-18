@@ -1,0 +1,3 @@
+在liunx环境下使用OTA_ToNewBin.c文件生成的SetOTABin.out可执行文件
+然后使用命令行./SetOTABin.out  原来的bin文件名字  新的bin文件名字  每x字节生成一次CRC16_Modebus校验
+例子：        ./SetOTABin.out Template.bin ALi_OTA.bin 254    每254字节填充一次CRC16校验，所以每包是256字节。
